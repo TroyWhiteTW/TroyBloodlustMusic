@@ -8,6 +8,10 @@ Version history. Original concept inspired by [OhnoBloodlust](https://github.com
 
 ## English Changelog
 
+### v1.1.6-release (2026-12-03)
+
+- Bumped `## Interface` to 120107 for compatibility with World of Warcraft 12.1.7
+
 ### v1.1.5-release (2026-10-18)
 
 - Bumped `## Interface` to 120105 for compatibility with World of Warcraft 12.1.5
@@ -56,6 +60,10 @@ Version history. Original concept inspired by [OhnoBloodlust](https://github.com
 ---
 
 ## 中文更新紀錄
+
+### v1.1.6-release (2026-12-03)
+
+- 更新 `## Interface` 至 120107，相容魔獸世界 12.1.7 版本
 
 ### v1.1.5-release (2026-10-18)
 
